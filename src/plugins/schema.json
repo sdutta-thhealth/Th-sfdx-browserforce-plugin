@@ -61,6 +61,15 @@
           ],
           "markdownDescription": "Setup: **User Interface → Density Settings** (`/lightning/setup/DensitySetup/home`)\n\nChooses the default display density of the org: \"Comfy\" or \"Compact\".\n\n![Density Settings](https://raw.githubusercontent.com/amtrack/sfdx-browserforce-plugin/main/src/plugins/density-settings/screenshot.webp)\n\n[Documentation](https://amtrack.github.io/sfdx-browserforce-plugin/settings/densitySettings/)"
         },
+        "documentGenerationSettings": {
+          "description": "Document Generation > General Settings. Enabling Design Document Templates in Salesforce also creates the Docgen Document Template Library.",
+          "allOf": [
+            {
+              "$ref": "#/definitions/documentGenerationSettings"
+            }
+          ],
+          "markdownDescription": "Document Generation > General Settings. Enabling Design Document Templates in Salesforce also creates the Docgen Document Template Library.\n\n[Documentation](https://amtrack.github.io/sfdx-browserforce-plugin/settings/documentGenerationSettings/)"
+        },
         "einsteinConversationInsights": {
           "allOf": [
             {
@@ -533,6 +542,16 @@
           "density": "Comfy"
         }
       ]
+    },
+    "documentGenerationSettings": {
+      "type": "object",
+      "properties": {
+        "designDocumentTemplates": {
+          "type": "boolean",
+          "title": "Design Document Templates in Salesforce"
+        }
+      },
+      "title": "Document Generation Settings"
     },
     "einsteinConversationInsights": {
       "type": "object",

@@ -10,6 +10,10 @@ import { CompanyInformation as companyInformation, companyInformationSchema } fr
 import { CustomerPortal as customerPortal, customerPortalSchema } from './customer-portal/index.js';
 import { DensitySettings as densitySettings, densitySettingsSchema } from './density-settings/index.js';
 import {
+  DocumentGenerationSettings as documentGenerationSettings,
+  documentGenerationSettingsSchema,
+} from './document-generation-settings/index.js';
+import {
   EinsteinConversationInsights as einsteinConversationInsights,
   einsteinConversationInsightsSchema,
 } from './einstein-conversation-insights/index.js';
@@ -65,6 +69,7 @@ export const drivers = {
   companyInformation,
   customerPortal,
   densitySettings,
+  documentGenerationSettings,
   einsteinConversationInsights,
   emailDeliverability,
   highVelocitySalesSettings,
@@ -95,6 +100,7 @@ export const schemas: Record<keyof typeof drivers, z.ZodType> = {
   companyInformation: companyInformationSchema,
   customerPortal: customerPortalSchema,
   densitySettings: densitySettingsSchema,
+  documentGenerationSettings: documentGenerationSettingsSchema,
   einsteinConversationInsights: einsteinConversationInsightsSchema,
   emailDeliverability: emailDeliverabilitySchema,
   highVelocitySalesSettings: highVelocitySalesSettingsSchema,
